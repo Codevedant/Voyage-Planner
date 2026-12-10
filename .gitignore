@@ -1,0 +1,21 @@
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+fastapi-service/.venv/
+fastapi-service/__pycache__/
+*.py[cod]
+
+# Local configuration
+.env
+.idea/
+.vscode/
+*.iml
+.env*
+.env.example
+

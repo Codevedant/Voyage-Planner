@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: voyage-api
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/travelapp}
+    username: ${SPRING_DATASOURCE_USERNAME:travelapp}
+    password: ${SPRING_DATASOURCE_PASSWORD:travelapp}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  jackson:
+    default-property-inclusion: non_null
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: always
+  servlet:
+    session:
+      cookie:
+        http-only: true
+        same-site: lax
+recommendation:
+  service:
+    url: ${RECOMMENDATION_SERVICE_URL:http://localhost:8000}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
